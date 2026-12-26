@@ -1,0 +1,68 @@
+******************************************* 
+27-Nov - Databases & Web Scraping 
+******************************************* 
+- need to find chip/MCU/sensor/actuator database: 
+    - answer from Brave Search AI: 
+            - https://search.brave.com/search?q=database+of+mcus%2C+sensors%2C+and+actuators+using+serial+number&source=desktop&conversation=09dabaf334ba1e9f04ac3ba8407dc9cfde6e&shared=1
+            - """database of mcus, sensors, and actuators using serial number
+
+            The **Binho I3C Devices Database** is a comprehensive, searchable catalog of **115 MIPI I3C-enabled devices** from **26 manufacturers**, covering microcontrollers, sensors, PMICs, and interface ICs. It tracks device specifications, supported transfer modes, and specification versions for silicon that supports the I3C interface.
+
+            For unique identification of individual microcontrollers for licensing or tracking, several MCU vendors including **STMicroelectronics**, **NXP**, **Atmel**, and **Texas Instruments** embed **unique serial numbers** within their recent ARM-based chips, accessible via **ICSP** (In-Circuit Serial Programming) or hardware registers.
+
+            To log and manage this sensor data, developers often use:
+            *   **Microcontroller Micro-Databases** (e.g., MDB) that store sensor readings and metadata on **SD cards** or **EEPROM** using libraries like the **Arduino Extended Database Library**.
+            *   **Serial Data Acquisition GUIs** that handshake with devices to query names, IDs, and dataset metadata, storing connections in a local registry.
+            *   **Time-series databases** like **InfluxDB** paired with **Grafana** for visualization, receiving data via **UDP** or **MQTT** from embedded systems.""" 
+
+    - https://binho.io/i3c-cafe/reference/devices/ - not exactly what I wanted 
+    - https://componentindex.net/ - this looks more like what I wanted 
+    - https://componentindex.net/boards/ - this has a lot of boards 
+        - https://componentindex.net/board/circuit-playground-express/ - I guess one problem is that it doesn't have the serial number or anything 
+        - I guess what I could do is have these be all of the defaults, and if the user wants another board, they would have to upload the datasheet for it, and my program would model based on the datasheet 
+    - https://componentindex.net/components/?view=list - lots of components 
+- how to web-scrape? 
+    - https://realpython.com/beautiful-soup-web-scraper-python/ - says Selenium might be needed 
+    - https://www.scrapingbee.com/blog/selenium-python/ 
+- also need a way to search the web in general to find documents 
+    - https://labex.io/tutorials/python-how-to-perform-web-searches-with-python-420948 - covers web searches with Python 
+- now I know Selenium works (just ran a few tests) 
+
+******************************************* 
+28-Nov - Web Scraping 
+******************************************* 
+- finished web scraping portion just to make boards.csv and components.csv 
+- need to work on getting datasheets and how to use them, but I think what I 
+should focus on more should be the physics and circuit simulation aspects 
+
+******************************************* 
+28-Nov - Code Outline & Structure + Refining Idea
+******************************************* 
+- based on simplicity of code structure and ease-of-use, I should make the 
+program take user input for each relevant value (and have them add a picture) 
+and then model the circuit / system based on that 
+
+******************************************* 
+1-Dec - Programming Logic 
+******************************************* 
+- needed syntax for almostEqual equivalent (since I can't use that here): https://www.w3schools.com/python/ref_func_round.asp 
+
+******************************************* 
+3-Dec - Fixing Bugs & Programming UI
+******************************************* 
+- asked Claude to tell me what bugs were in my code and help me fix them 
+    - eventually asked it to just fix minor bugs for me and bring larger bugs to my attention so as to not waste too much time 
+
+******************************************* 
+4-Dec - Understanding, Revising, Final Touches, Video, & Submission Details
+******************************************* 
+- I don't have time to go through and understand the main_copy.py code that I 
+was messing around with last night, with Claude, so I created main_tmp.py to 
+bring in all the UI parts without any new circuit logic so that all circuit logic 
+is what I understand 
+- I will have to go through and add all my citations to the citations file and 
+make the video as well 
+- Also need to go back and make sure I really understand the code I wrote for 
+circuit analysis and device library 
+- Removed ability to add images because it wasn't working properly 
+- spent time to understand main_copy.py, so kept added devices and replaced main.py with main_copy.py 
