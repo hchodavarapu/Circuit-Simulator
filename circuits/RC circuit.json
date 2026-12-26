@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "name": "B3",
+      "x": 340,
+      "y": 240,
+      "rotation": 0,
+      "type": "battery",
+      "voltage": 9.0,
+      "internalR": 0.1
+    },
+    {
+      "name": "M1",
+      "x": 460,
+      "y": 340,
+      "rotation": 180,
+      "type": "nmos",
+      "thresholdVoltage": 1.0,
+      "isOn": true
+    },
+    {
+      "name": "R6",
+      "x": 340,
+      "y": 420,
+      "rotation": 0,
+      "type": "resistor",
+      "resistance": 200.0
+    },
+    {
+      "name": "B4",
+      "x": 660,
+      "y": 340,
+      "rotation": 0,
+      "type": "battery",
+      "voltage": 5.0,
+      "internalR": 0.1
+    },
+    {
+      "name": "J8",
+      "x": 440.0,
+      "y": 241.0,
+      "rotation": 0,
+      "type": "junction"
+    },
+    {
+      "name": "S3",
+      "x": 560,
+      "y": 220,
+      "rotation": 0,
+      "type": "switch",
+      "isClosed": true
+    }
+  ],
+  "wires": [
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        3,
+        1
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    [
+      [
+        3,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    [
+      [
+        5,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  ],
+  "routes": [
+    null,
+    {
+      "firstHorizontal": true,
+      "lanes": [
+        220
+      ]
+    },
+    null,
+    null,
+    null,
+    {
+      "firstHorizontal": false,
+      "lanes": []
+    },
+    {
+      "firstHorizontal": true,
+      "lanes": []
+    }
+  ],
+  "partCounts": {
+    "battery": 4,
+    "resistor": 6,
+    "junction": 8,
+    "S": 3,
+    "C": 6,
+    "L": 1,
+    "M": 1
+  },
+  "simTime": 269.76666666658565
+}

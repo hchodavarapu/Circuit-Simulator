@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "name": "B1",
+      "x": 260,
+      "y": 180,
+      "rotation": 0,
+      "type": "battery",
+      "voltage": 9.0,
+      "internalR": 0.1
+    },
+    {
+      "name": "R1",
+      "x": 260,
+      "y": 360,
+      "rotation": 0,
+      "type": "resistor",
+      "resistance": 200.0
+    },
+    {
+      "name": "LED",
+      "x": 140.0,
+      "y": 260,
+      "rotation": 90,
+      "type": "device",
+      "minVoltage": 3.0,
+      "maxVoltage": 20.0,
+      "current": 0.1,
+      "imagePath": null
+    }
+  ],
+  "wires": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ]
+  ],
+  "routes": [
+    null,
+    null,
+    null
+  ],
+  "partCounts": {
+    "battery": 1,
+    "resistor": 1,
+    "junction": 0
+  }
+}

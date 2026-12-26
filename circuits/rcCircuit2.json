@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "name": "B1",
+      "x": 620,
+      "y": 220,
+      "rotation": 0,
+      "type": "battery",
+      "voltage": 9.0,
+      "internalR": 0.1
+    },
+    {
+      "name": "R1",
+      "x": 480,
+      "y": 320,
+      "rotation": 90,
+      "type": "resistor",
+      "resistance": 200.0
+    },
+    {
+      "name": "C1",
+      "x": 620,
+      "y": 460,
+      "rotation": 0,
+      "type": "capacitor",
+      "capacitance": 0.1,
+      "voltageRating": null,
+      "lastVoltage": 8.326952004553949
+    }
+  ],
+  "wires": [
+    [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ]
+    ]
+  ],
+  "routes": [
+    null,
+    null,
+    null
+  ],
+  "partCounts": {
+    "battery": 1,
+    "resistor": 1,
+    "junction": 0,
+    "C": 1
+  },
+  "simTime": 54.53333333333088
+}
