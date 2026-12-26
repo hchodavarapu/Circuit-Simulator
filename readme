@@ -4,11 +4,13 @@ Place your readme file here
 Features List
 ###############################################
 
-Place your features list here.
+# added after 3:00 pm 12/04 
+- can add Batteries, Resistors, Custom Devices, MOSFETs, Capacitors, Inductors, LEDs (and Switches) 
+- can add wires between them 
+- automatic simulation of circuit (via circuit analysis) 
 
 ###############################################
 Grading Shortcuts
 ###############################################
 
-Place your grading shortcuts here.
-
+- keyboard shortcuts are in the app itself (press ?) (this was implemented by Claude) 
